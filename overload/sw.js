@@ -1,6 +1,6 @@
 // Overload: internetsiz çalışma için önbellek.
 // Yeni sürüm yayınlarken VERSION değerini artır.
-const VERSION = 'overload-v1';
+const VERSION = 'overload-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
